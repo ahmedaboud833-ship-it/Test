@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prep 3 English exam · Mr Mahmoud Khaled</title>
+<style>
+  :root {
+    --ink: #251f21;
+    --ink-2: #585254;
+    --ink-4: #c0bebf;
+    --hairline: #eae9ea;
+    --teal: #73a89a;
+    --red: #ed313e;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #fff; }
+  body {
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 24px;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 28px 20px 40px; }
+  .title { margin: 0; font-size: 28px; line-height: 34px; font-weight: 600; letter-spacing: -0.02em; }
+  .fact { margin: 8px 0 0; font-size: 14px; color: var(--ink-2); }
+  .intro { margin: 18px 0 0; font-size: 16px; line-height: 26px; }
+  .block { margin-top: 28px; }
+  .label { display: block; margin: 0 0 6px; font-size: 13px; font-weight: 600; color: var(--ink-2); }
+  .group-label { margin: 0 0 6px; font-size: 13px; color: var(--ink-2); }
+  .group-head { margin: 0 0 14px; font-size: 21px; line-height: 28px; font-weight: 600; letter-spacing: -0.02em; }
+  input[type="text"] {
+    width: 100%; min-height: 48px; padding: 11px 12px;
+    border: 1px solid var(--hairline); border-radius: 6px;
+    background: #fff; color: var(--ink); font: inherit; font-size: 16px;
+  }
+  input[type="text"]:focus { outline: 2px solid var(--teal); outline-offset: 1px; border-color: var(--teal); }
+  .field + .field { margin-top: 18px; }
+  .parts { list-style: none; margin: 0; padding: 0; }
+  .parts li { display: flex; gap: 12px; padding: 12px 0; border-top: 1px solid var(--hairline); }
+  .parts li:last-child { border-bottom: 1px solid var(--hairline); }
+  .parts .n { flex: none; width: 18px; color: var(--ink-2); }
+  .parts .name { font-weight: 600; }
+  .parts .count { font-size: 14px; color: var(--ink-2); }
+  button { font: inherit; cursor: pointer; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 48px; padding: 12px 20px; border-radius: 6px;
+    border: 1px solid var(--hairline); background: #fff; color: var(--ink);
+    font-size: 16px; text-align: center;
+  }
+  .btn:hover { border-color: var(--ink-4); }
+  .btn:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+  .btn-primary { background: #3b2b2f; border-color: #3b2b2f; color: #fff; }
+  .btn-primary:hover { background: #2c2023; border-color: #2c2023; }
+  .btn[disabled] { opacity: 0.4; cursor: default; }
+  .btn[disabled]:hover { border-color: var(--hairline); }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+  .hint { margin: 10px 0 0; font-size: 13px; line-height: 20px; color: var(--ink-2); }
+  .meter { margin: 18px 0 20px; }
+  .meter-row { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 8px;
+    font-size: 12px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-2); }
+  .bar { height: 6px; border-radius: 3px; background: var(--hairline); overflow: hidden; }
+  .bar span { display: block; height: 100%; border-radius: 3px; background: var(--teal); transition: width 180ms ease; }
+  .passage { margin: 0 0 18px; padding: 14px 16px; border: 1px solid var(--hairline); border-radius: 12px; }
+  .passage-label { margin: 0 0 8px; font-size: 12px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-2); }
+  .passage p.text { margin: 0; font-size: 15px; line-height: 24px; }
+  .prompt { margin: 0 0 16px; font-size: 18px; line-height: 28px; }
+  .num { color: var(--ink-2); font-weight: 600; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .option {
+    display: flex; align-items: flex-start; gap: 12px; width: 100%;
+    min-height: 48px; padding: 12px 14px; text-align: left;
+    border: 1px solid var(--hairline); border-radius: 8px; background: #fff;
+    color: var(--ink); font-size: 16px; line-height: 24px;
+  }
+  .option:hover { border-color: var(--ink-4); }
+  .option[aria-pressed="true"] { border-color: var(--teal); box-shadow: inset 0 0 0 1px var(--teal); background: rgba(115,168,154,0.08); }
+  .option .letter { flex: none; width: 20px; font-weight: 600; color: var(--ink-2); }
+  .option[aria-pressed="true"] .letter { color: var(--teal); }
+  .nav { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; margin-top: 20px; }
+  .callout { margin-top: 20px; padding: 16px; border-radius: 12px; background: #f7f3f1; }
+  .callout h3 { margin: 0 0 6px; font-size: 15px; line-height: 22px; }
+  .callout p { margin: 0; font-size: 14px; line-height: 22px; color: var(--ink-2); }
+  .callout .nav { margin-top: 14px; }
+  .result { margin-top: 18px; }
+  .result-name { margin: 0 0 4px; font-size: 15px; font-weight: 600; color: var(--ink-2); }
+  .score { margin: 0; font-size: 56px; line-height: 60px; font-weight: 600; letter-spacing: -0.03em; }
+  .score span { font-size: 24px; color: var(--ink-2); letter-spacing: 0; }
+  .band { margin: 8px 0 0; font-size: 17px; line-height: 26px; }
+  .detail { margin: 4px 0 0; font-size: 14px; line-height: 22px; color: var(--ink-2); }
+  .review { margin-top: 12px; }
+  .item { padding: 14px 0 0; border-top: 1px solid var(--hairline); margin-top: 14px; }
+  .item:first-child { margin-top: 0; }
+  .item .q { margin: 0 0 6px; font-size: 15px; line-height: 24px; }
+  .item .line { margin: 2px 0 0; font-size: 14px; line-height: 22px; color: var(--ink-2); }
+  .item .wrong { color: var(--red); }
+  .item .right { color: var(--ink); font-weight: 600; }
+  .mark-right { margin-right: 8px; color: var(--teal); font-weight: 600; }
+  .mark-wrong { margin-right: 8px; color: var(--red); font-weight: 600; }
+  .closing { margin-top: 32px; font-size: 13px; line-height: 20px; color: var(--ink-2); }
+  .send-status { margin-top: 20px; padding: 16px; border-radius: 12px; background: #f7f3f1; font-size: 15px; line-height: 24px; }
+  .send-status .ar { display: block; font-size: 14px; color: var(--ink-2); }
+  .send-status.ok { background: rgba(115,168,154,0.14); }
+  .send-status.warn { background: #fdf3e3; }
+  .hidden { display: none; }
+  /* ===== حماية منع الغش أثناء الامتحان ===== */
+  body.exam-locked {
+    -webkit-user-select: none; user-select: none;
+    -webkit-touch-callout: none;
+  }
+  body.exam-locked input { -webkit-user-select: text; user-select: text; }
+  .guard-cover {
+    position: fixed; inset: 0; z-index: 9999; background: #251f21; color: #fff;
+    display: none; align-items: center; justify-content: center; text-align: center;
+    padding: 24px; font-size: 20px; line-height: 32px; font-weight: 600;
+  }
+  .guard-cover.show { display: flex; }
+  .watermark {
+    position: fixed; inset: 0; z-index: 9000; pointer-events: none; overflow: hidden;
+    display: none; flex-wrap: wrap; align-content: space-around; justify-content: space-around;
+  }
+  .watermark.show { display: flex; }
+  .watermark span {
+    transform: rotate(-24deg); margin: 46px 30px; white-space: nowrap;
+    font-size: 21px; font-weight: 700; color: rgba(37,31,33,0.17);
+  }
+  .guard-toast {
+    position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%); z-index: 10000;
+    max-width: calc(100vw - 32px); padding: 12px 18px; border-radius: 10px;
+    background: #251f21; color: #fff; font-size: 15px; line-height: 23px; text-align: center;
+    display: none; box-shadow: 0 8px 28px rgba(0,0,0,0.28);
+  }
+  .guard-toast.show { display: block; }
+  .rules-box {
+    margin-top: 20px; padding: 16px; border-radius: 12px;
+    background: #fdf3e3; border: 1px solid #f0dcb4; font-size: 15px; line-height: 26px;
+  }
+  .rules-box h3 { margin: 0 0 6px; font-size: 16px; }
+  .rules-box ul { margin: 0; padding-inline-start: 20px; }
+  .timer-banner {
+    margin-top: 18px; padding: 14px 16px; border-radius: 12px; text-align: center;
+    background: #251f21; color: #fff; font-size: 17px; line-height: 27px; font-weight: 600;
+  }
+  .timer-banner .exam-timer {
+    display: inline-block; min-width: 86px; font-size: 30px; line-height: 36px; font-weight: 700;
+    font-variant-numeric: tabular-nums; letter-spacing: 0.04em; vertical-align: middle;
+  }
+  .timer-banner.danger { background: #b3122a; animation: timer-pulse 1s ease-in-out infinite; }
+  @keyframes timer-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.72; } }
+  .timeup-banner {
+    margin-top: 20px; padding: 16px; border-radius: 12px; text-align: center;
+    background: #fdecec; border: 1px solid #f5c2c6; color: #7a1420;
+    font-size: 18px; line-height: 28px; font-weight: 700;
+  }
+  .cancel-banner {
+    margin-top: 20px; padding: 16px; border-radius: 12px;
+    background: #fdecec; border: 1px solid #f5c2c6; color: #7a1420;
+    font-size: 16px; line-height: 27px; font-weight: 600;
+  }
+  @media print {
+    .wrap, .watermark, .guard-toast { display: none !important; }
+    body::after {
+      content: "غير مسموح أثناء الامتحان.";
+      display: block; padding: 40px; font-size: 22px; text-align: center;
+    }
+  }
+  @media (max-width: 480px) {
+    .prompt { font-size: 17px; line-height: 26px; }
+    .score { font-size: 48px; line-height: 52px; }
+    .nav .btn { flex: 1 1 100%; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1 class="title">Prep 3 English exam</h1>
+  <p class="fact">20 multiple-choice questions · Term 1</p>
+  <main id="app"></main>
+  <p class="closing">Questions from Mr Mahmoud Khaled's Prep 3 Term 1 model exams. When you finish, your result is sent to your teacher.</p>
+</div>
+<div class="guard-cover" id="guard-cover" dir="rtl" lang="ar">تم إخفاء الامتحان لأنك غادرت الصفحة.</div>
+<div class="watermark" id="watermark" aria-hidden="true"></div>
+<div class="guard-toast" id="guard-toast" dir="rtl" lang="ar" role="alert"></div>
+<script>
+// ===== إعدادات الربط بجوجل شيت — ضع الرابط والمفتاح هنا =====
+const CONFIG = {
+  APPS_SCRIPT_URL: 'https://script.google.com/macros/s/AKfycbwBerpctnTR_KQ8ox5IVuaYDVALZIKpWlOwHSlZd_6vFGPzNm76QWojtDFLCxWkKhE/exec',
+  SUBMIT_KEY: 'tycSModkLiV_-ojO53fGJ70g',
+  EXAM_ID: 'prep3-english-term1'
+};
+const DATA = {
+  "parts": [
+    "Vocabulary and word formation",
+    "Grammar",
+    "Reading comprehension",
+    "The story: The School Garden Project"
+  ],
+  "passages": {
+    "bird": {
+      "label": "Read the passage, then answer the two questions.",
+      "text": "One sunny morning, a young boy named Omar found an old, weak bird in his garden. He liked the bird which was very beautiful. The bird could not fly because its wing was hurt. Omar felt sorry for the little bird, so he decided to help it. He gently picked it up and put it in a small cardboard box with soft cotton. Every day after finishing his homework, Omar fed the bird seeds and gave it water. He took care of the bird for two weeks until its wing became strong again. One morning, Omar opened the box near an open window. The bird flew up high into the sky happily and sang a sweet song. Omar felt very proud because his small act of kindness saved a life. This simple story teaches us that helping animals brings great happiness exactly like helping people."
+    },
+    "ai": {
+      "label": "Read the passage, then answer the two questions.",
+      "text": "Last month, our teacher asked us to use artificial intelligence to help with a project. My group was preparing a presentation about protecting the environment. We used an AI tool to suggest ideas and organize our notes. It gave us suggestions, but some information was unclear, so we checked facts in our textbook and trusted websites. One suggestion was to create posters encouraging students to save water. We liked the idea and designed the posters ourselves. Our teacher reminded us that AI can be useful, but it should not replace our thinking. She also explained that people are responsible for checking information before using it. I realized that AI is like a helpful assistant: it can save time and offer ideas, but we must make decisions ourselves. Since then, I have used AI more carefully, checking its answers carefully before accepting them."
+    }
+  },
+  "questions": [
+    {
+      "part": 0,
+      "source": "Model 1, Q1.1",
+      "prompt": "Reading books is ______ because it helps you gain knowledge and understand different cultures.",
+      "options": [
+        "dangerous",
+        "boring",
+        "useful",
+        "brave"
+      ],
+      "answer": 2
+    },
+    {
+      "part": 0,
+      "source": "Model 1, Q1.5",
+      "prompt": "We add the prefix ______ to give the opposite of \"patient\".",
+      "options": [
+        "in-",
+        "im-",
+        "il-",
+        "un-"
+      ],
+      "answer": 1
+    },
+    {
+      "part": 0,
+      "source": "Model 1, Q1.4",
+      "prompt": "The synonym of \"kind\" is ______.",
+      "options": [
+        "cruel",
+        "unkind",
+        "bad",
+        "friendly"
+      ],
+      "answer": 3
+    },
+    {
+      "part": 0,
+      "source": "Model 3, Q1.5",
+      "prompt": "______ means the ability to understand and share someone else's feelings.",
+      "options": [
+        "Empathy",
+        "Creation",
+        "Hesitation",
+        "Evil"
+      ],
+      "answer": 0
+    },
+    {
+      "part": 0,
+      "source": "Model 11, Q1.5",
+      "prompt": "We add the suffix ______ to turn the adjective \"critical\" into an adverb.",
+      "options": [
+        "-ily",
+        "-ing",
+        "-ly",
+        "-ion"
+      ],
+      "answer": 2
+    },
+    {
+      "part": 0,
+      "source": "Model 11, Q1.2",
+      "prompt": "Some robots are very simple; other robots are more advanced. The word \"advanced\" means ______.",
+      "options": [
+        "lazy",
+        "silly",
+        "ancient",
+        "developed"
+      ],
+      "answer": 3
+    },
+    {
+      "part": 0,
+      "source": "Model 9, Q1.4",
+      "prompt": "The prefix ______ is added to the word \"understanding\" to give its opposite.",
+      "options": [
+        "il-",
+        "mis-",
+        "un-",
+        "dis-"
+      ],
+      "answer": 1
+    },
+    {
+      "part": 1,
+      "source": "Model 8, Q5.3",
+      "prompt": "If he had studied harder, he ______ the exam.",
+      "options": [
+        "passes",
+        "would pass",
+        "would have passed",
+        "will pass"
+      ],
+      "answer": 2
+    },
+    {
+      "part": 1,
+      "source": "Model 4, Q5.2",
+      "prompt": "The exam papers will ______ by the teacher.",
+      "options": [
+        "check",
+        "be checked",
+        "checked",
+        "be checking"
+      ],
+      "answer": 1
+    },
+    {
+      "part": 1,
+      "source": "Model 4, Q5.1",
+      "prompt": "We ______ in this city since 2017.",
+      "options": [
+        "have lived",
+        "live",
+        "lived",
+        "are living"
+      ],
+      "answer": 0
+    },
+    {
+      "part": 1,
+      "source": "Model 5, Q4.2",
+      "prompt": "He arrived late, so he didn't catch the train. If he ______ late, he would have caught the train.",
+      "options": [
+        "didn't arrive",
+        "wouldn't arrive",
+        "hasn't arrived",
+        "hadn't arrived"
+      ],
+      "answer": 3
+    },
+    {
+      "part": 1,
+      "source": "Model 3, Q4.2",
+      "prompt": "It's necessary to respect your teachers. You ______ respect your teachers.",
+      "options": [
+        "must",
+        "mustn't",
+        "needn't",
+        "can't"
+      ],
+      "answer": 0
+    },
+    {
+      "part": 1,
+      "source": "Model 9, Q4.1",
+      "prompt": "Ayman said to Hamza, \"I will give you the money you need.\" Ayman told Hamza that he ______ give him the money he needed.",
+      "options": [
+        "will",
+        "would",
+        "can",
+        "is"
+      ],
+      "answer": 1
+    },
+    {
+      "part": 2,
+      "passage": "bird",
+      "source": "Model 13, Q2A.1",
+      "prompt": "Omar found the injured bird in his ______.",
+      "options": [
+        "school",
+        "garden",
+        "street",
+        "bedroom"
+      ],
+      "answer": 1
+    },
+    {
+      "part": 2,
+      "passage": "bird",
+      "source": "Model 13, Q2A.2",
+      "prompt": "Omar took care of the bird for ______ days.",
+      "options": [
+        "fourteen",
+        "ten",
+        "two",
+        "thirteen"
+      ],
+      "answer": 0
+    },
+    {
+      "part": 2,
+      "passage": "ai",
+      "source": "Model 6, Q2A.1",
+      "prompt": "The students' presentation was about protecting the ______.",
+      "options": [
+        "weather",
+        "humans",
+        "environment",
+        "sun"
+      ],
+      "answer": 2
+    },
+    {
+      "part": 2,
+      "passage": "ai",
+      "source": "Model 6, Q2A.2",
+      "prompt": "What does the word \"replace\" mean in the passage?",
+      "options": [
+        "Learn from",
+        "Work with",
+        "Look for",
+        "Take the place of"
+      ],
+      "answer": 3
+    },
+    {
+      "part": 3,
+      "source": "Model 1, Q3A.1",
+      "prompt": "Some members wanted to ______, but Zeina encouraged them to go on.",
+      "options": [
+        "quit",
+        "compose",
+        "create",
+        "innovate"
+      ],
+      "answer": 0
+    },
+    {
+      "part": 3,
+      "source": "Model 7, Q3A.2",
+      "prompt": "Zeina felt ______ when students laughed at her.",
+      "options": [
+        "happy",
+        "tired",
+        "hurt",
+        "proud"
+      ],
+      "answer": 2
+    },
+    {
+      "part": 3,
+      "source": "Model 6, Q3A.1",
+      "prompt": "Zeina wrote a simple ______ about her ideas for the garden.",
+      "options": [
+        "party",
+        "proposal",
+        "courage",
+        "poster"
+      ],
+      "answer": 1
+    }
+  ]
+};
+const LETTERS = ['a', 'b', 'c', 'd'];
+const TOTAL = DATA.questions.length;
+
+const state = {
+  stage: 'intro',
+  name: '',
+  klass: '',
+  index: 0,
+  answers: DATA.questions.map(() => null),
+  showAll: false,
+  confirmFinish: false,
+  attemptId: null,
+  startedAt: null,
+  cancelledAttempts: 0,
+  cancelMessage: '',
+  deadline: null,      // موعد انتهاء الـ10 دقائق (لا يتوقف ولا يُصفّر عند الخروج)
+  timeUp: false,       // هل انتهى الوقت وسُلّم تلقائيًا؟
+  sendStatus: 'idle' // idle | sending | sent | queued | not-configured
+};
+
+const app = document.getElementById('app');
+
+function countInPart(part) {
+  return DATA.questions.filter((q) => q.part === part).length;
+}
+
+function band(score) {
+  const ratio = score / TOTAL;
+  if (ratio >= 0.9) return 'Excellent. Almost perfect.';
+  if (ratio >= 0.75) return 'Very good. A little more practice and you are there.';
+  if (ratio >= 0.6) return 'Good. Check the questions you missed below.';
+  return 'Keep practising. The review below shows what to work on.';
+}
+
+function score() {
+  return state.answers.reduce((total, answer, i) => total + (answer === DATA.questions[i].answer ? 1 : 0), 0);
+}
+
+function choiceLabel(i) {
+  const picked = state.answers[i];
+  return picked === null ? 'Not answered' : LETTERS[picked] + '. ' + DATA.questions[i].options[picked];
+}
+
+function correctLabel(i) {
+  const a = DATA.questions[i].answer;
+  return LETTERS[a] + '. ' + DATA.questions[i].options[a];
+}
+
+function esc(text) {
+  return String(text).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+// ===== إرسال النتيجة إلى جوجل شيت =====
+const QUEUE_KEY = 'exam-result-queue-v1';
+
+function isConfigured() {
+  return CONFIG.APPS_SCRIPT_URL.indexOf('http') === 0 &&
+    CONFIG.APPS_SCRIPT_URL.indexOf('PUT_YOUR') === -1 &&
+    CONFIG.SUBMIT_KEY.indexOf('PUT_YOUR') === -1;
+}
+
+function makeAttemptId() {
+  if (window.crypto && crypto.randomUUID) return crypto.randomUUID();
+  return 'att-' + Date.now() + '-' + Math.random().toString(36).slice(2, 10);
+}
+
+// ===== تايمر الامتحان: 10 دقائق لا تتوقف =====
+const EXAM_MINUTES = 10;
+const SESSION_KEY = 'exam-timer-session-v1';
+let timerInterval = null;
+
+function saveSession(inExam) {
+  if (!state.deadline) return;
+  try {
+    localStorage.setItem(SESSION_KEY, JSON.stringify({
+      examId: CONFIG.EXAM_ID,
+      deadline: state.deadline,
+      startedAt: state.startedAt,
+      name: state.name.trim(),
+      klass: state.klass.trim(),
+      cancelledAttempts: state.cancelledAttempts,
+      inExam: !!inExam
+    }));
+  } catch (e) {}
+}
+
+function clearSession() {
+  state.deadline = null;
+  if (timerInterval) { clearInterval(timerInterval); timerInterval = null; }
+  try { localStorage.removeItem(SESSION_KEY); } catch (e) {}
+}
+
+function remainingMs() {
+  return state.deadline ? state.deadline - Date.now() : EXAM_MINUTES * 60 * 1000;
+}
+
+function formatRemaining(ms) {
+  const totalSec = Math.max(0, Math.ceil(ms / 1000));
+  const m = Math.floor(totalSec / 60);
+  const sec = totalSec % 60;
+  return m + ':' + (sec < 10 ? '0' : '') + sec;
+}
+
+function paintTimer() {
+  const ms = remainingMs();
+  const text = formatRemaining(ms);
+  Array.prototype.forEach.call(document.querySelectorAll('.exam-timer'), (el) => {
+    el.textContent = text;
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.timer-banner'), (el) => {
+    el.classList.toggle('danger', ms <= 60000);
+  });
+  return ms;
+}
+
+function startTimerLoop() {
+  if (timerInterval) clearInterval(timerInterval);
+  paintTimer();
+  timerInterval = setInterval(() => {
+    if (!state.deadline) { clearInterval(timerInterval); timerInterval = null; return; }
+    if (paintTimer() <= 0) finishExam(true); // انتهى الوقت: تسليم تلقائي
+  }, 250);
+}
+
+// استعادة جلسة تايمر سابقة بعد إغلاق الصفحة أو إعادة تحميلها
+function restoreSession() {
+  let saved = null;
+  try { saved = JSON.parse(localStorage.getItem(SESSION_KEY)); } catch (e) {}
+  if (!saved || saved.examId !== CONFIG.EXAM_ID || !saved.deadline) return;
+  state.deadline = saved.deadline;
+  state.startedAt = saved.startedAt || null;
+  state.name = saved.name || '';
+  state.klass = saved.klass || '';
+  state.cancelledAttempts = saved.cancelledAttempts || 0;
+  state.answers = DATA.questions.map(() => null);
+  state.index = 0;
+  state.stage = 'intro';
+  if (saved.inExam) {
+    // كان داخل الامتحان ثم غادر/أُغلقت الصفحة: إلغاء وبدء الأسئلة من الأول، والتايمر مستمر
+    state.cancelledAttempts++;
+    state.cancelMessage = 'تم إلغاء المحاولة لأنك غادرت صفحة الامتحان. ابدأ حل الأسئلة من جديد، والتايمر ما زال يعمل ولم يتوقف.' +
+      ' (عدد المحاولات الملغاة: ' + state.cancelledAttempts + ')';
+    saveSession(false);
+  }
+  if (remainingMs() <= 0) {
+    finishExam(true); // انتهى الوقت أثناء الغياب: تسليم تلقائي بالإجابات الفارغة
+    return;
+  }
+  startTimerLoop();
+}
+
+function loadQueue() {
+  try { return JSON.parse(localStorage.getItem(QUEUE_KEY)) || []; }
+  catch (e) { return []; }
+}
+
+function saveQueue(queue) {
+  try { localStorage.setItem(QUEUE_KEY, JSON.stringify(queue)); } catch (e) {}
+}
+
+function buildPayload() {
+  const result = score();
+  const mistakes = DATA.questions.map((q, i) => i)
+    .filter((i) => state.answers[i] !== DATA.questions[i].answer)
+    .map((i) => ({
+      number: i + 1,
+      part: DATA.parts[DATA.questions[i].part],
+      prompt: DATA.questions[i].prompt,
+      studentAnswer: choiceLabel(i),
+      correctAnswer: correctLabel(i)
+    }));
+  return {
+    key: CONFIG.SUBMIT_KEY,
+    examId: CONFIG.EXAM_ID,
+    attemptId: state.attemptId,
+    name: state.name.trim(),
+    klass: state.klass.trim(),
+    score: result,
+    total: TOTAL,
+    percentage: Math.round((result / TOTAL) * 100),
+    answers: state.answers.slice(),
+    mistakes: mistakes,
+    durationSec: state.startedAt ? Math.min(EXAM_MINUTES * 60, Math.round((Date.now() - state.startedAt) / 1000)) : null,
+    cancelledAttempts: state.cancelledAttempts,
+    submittedAt: new Date().toISOString()
+  };
+}
+
+function paintSendStatus() {
+  const box = document.getElementById('send-status');
+  if (!box) return;
+  const messages = {
+    'sending': ['Sending your result to your teacher…', 'جارٍ إرسال نتيجتك إلى المعلم…', ''],
+    'sent': ['✓ Your result was sent to your teacher.', 'تم إرسال نتيجتك إلى المعلم بنجاح.', 'ok'],
+    'queued': ['Saved on this device. It will be sent automatically when the internet returns — please open this page again when you are online.', 'نتيجتك محفوظة على الجهاز وستُرسل تلقائيًا عند عودة الإنترنت. افتح الصفحة مرة أخرى عندما يتوفر اتصال.', 'warn'],
+    'not-configured': ['Result saved on this device. Sending is not switched on yet — show this screen to your teacher.', 'النتيجة محفوظة على الجهاز، والإرسال غير مفعّل بعد. اعرض هذه الشاشة على المعلم.', 'warn']
+  };
+  const m = messages[state.sendStatus];
+  if (!m) { box.className = 'send-status hidden'; box.innerHTML = ''; return; }
+  box.className = 'send-status ' + m[2];
+  box.innerHTML = esc(m[0]) + '<span class="ar" dir="rtl" lang="ar">' + esc(m[1]) + '</span>';
+}
+
+let flushing = false;
+function flushQueue() {
+  if (flushing || !isConfigured()) return Promise.resolve();
+  const queue = loadQueue();
+  if (!queue.length) return Promise.resolve();
+  flushing = true;
+  const item = queue[0];
+  // text/plain لتجنب CORS preflight مع Apps Script
+  return fetch(CONFIG.APPS_SCRIPT_URL, {
+    method: 'POST',
+    headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+    body: JSON.stringify(item)
+  }).then((res) => res.json()).then((data) => {
+    flushing = false;
+    if (data && (data.ok || data.duplicate)) {
+      saveQueue(loadQueue().filter((q) => q.attemptId !== item.attemptId));
+      if (state.attemptId === item.attemptId) { state.sendStatus = 'sent'; paintSendStatus(); }
+      return flushQueue();
+    }
+    if (state.attemptId === item.attemptId) { state.sendStatus = 'queued'; paintSendStatus(); }
+  }).catch(() => {
+    flushing = false;
+    if (state.attemptId === item.attemptId) { state.sendStatus = 'queued'; paintSendStatus(); }
+  });
+}
+
+function submitResult() {
+  const payload = buildPayload();
+  const queue = loadQueue();
+  if (!queue.some((q) => q.attemptId === payload.attemptId)) {
+    queue.push(payload);
+    saveQueue(queue);
+  }
+  if (!isConfigured()) { state.sendStatus = 'not-configured'; return; }
+  state.sendStatus = navigator.onLine ? 'sending' : 'queued';
+  flushQueue();
+}
+
+window.addEventListener('online', flushQueue);
+
+// ===== حماية منع الغش: الخروج من الصفحة يلغي المحاولة =====
+// ملحوظة صريحة: صفحة ويب لا تستطيع منع لقطة شاشة نظام التشغيل أو
+// التطبيقات العائمة منعًا مطلقًا؛ الحماية هنا كشف + إلغاء + إخفاء + علامة مائية.
+const guardCover = document.getElementById('guard-cover');
+const guardToast = document.getElementById('guard-toast');
+const watermarkEl = document.getElementById('watermark');
+let guardSuppressUntil = 0;      // مهلة قصيرة عند البدء/ملء الشاشة حتى لا نلغي بالخطأ
+let guardFullscreenOn = false;   // هل دخلنا ملء الشاشة فعلًا؟
+let guardBaseline = null;        // أبعاد النافذة المرئية عند بدء الامتحان
+let guardOrientationAt = 0;
+let guardToastTimer = null;
+let guardPrintScreenAt = 0;
+
+function examActive() { return state.stage === 'exam'; }
+function guardSuppressed() { return Date.now() < guardSuppressUntil; }
+
+function showGuardCover() { guardCover.classList.add('show'); }
+function hideGuardCover() { guardCover.classList.remove('show'); }
+
+function guardWarning(msg) {
+  guardToast.textContent = msg;
+  guardToast.classList.add('show');
+  if (guardToastTimer) clearTimeout(guardToastTimer);
+  guardToastTimer = setTimeout(() => guardToast.classList.remove('show'), 3200);
+}
+
+function updateWatermark() {
+  const label = (state.name.trim() + (state.klass.trim() ? ' · ' + state.klass.trim() : '')) || 'Exam';
+  let html = '';
+  for (let i = 0; i < 18; i++) html += '<span>' + esc(label) + '</span>';
+  watermarkEl.innerHTML = html;
+}
+
+function viewportSize() {
+  const vv = window.visualViewport;
+  return vv ? { w: vv.width, h: vv.height } : { w: window.innerWidth, h: window.innerHeight };
+}
+
+function resetGuardBaseline() {
+  // ننتظر استقرار الأبعاد بعد ملء الشاشة/التدوير قبل اعتمادها أساسًا للمقارنة
+  setTimeout(() => { if (examActive()) guardBaseline = viewportSize(); }, 350);
+}
+
+function enterExamGuard() {
+  document.body.classList.add('exam-locked');
+  updateWatermark();
+  watermarkEl.classList.add('show');
+  hideGuardCover();
+  guardSuppressUntil = Date.now() + 1500;
+  guardBaseline = viewportSize();
+  resetGuardBaseline();
+  // ملء الشاشة إن دعمه المتصفح؛ رفضه لا يمنع الامتحان
+  const el = document.documentElement;
+  const req = el.requestFullscreen || el.webkitRequestFullscreen;
+  if (req && !document.fullscreenElement) {
+    try {
+      const r = req.call(el);
+      if (r && r.catch) r.catch(() => {});
+    } catch (e) {}
+  }
+}
+
+function exitExamGuard() {
+  document.body.classList.remove('exam-locked');
+  watermarkEl.classList.remove('show');
+  guardBaseline = null;
+  guardFullscreenOn = false;
+  if (document.fullscreenElement && document.exitFullscreen) {
+    try { const r = document.exitFullscreen(); if (r && r.catch) r.catch(() => {}); } catch (e) {}
+  }
+}
+
+// إلغاء المحاولة والرجوع للبداية من الأول
+function cancelAttempt() {
+  if (!examActive()) return;
+  showGuardCover(); // إخفاء فوري للأسئلة
+  state.cancelledAttempts++;
+  state.answers = DATA.questions.map(() => null);
+  state.index = 0;
+  state.showAll = false;
+  state.confirmFinish = false;
+  state.attemptId = null;
+  // التايمر يفضل شغال: لا نلمس state.deadline ولا state.startedAt
+  state.sendStatus = 'idle';
+  state.stage = 'intro';
+  state.cancelMessage = 'تم إلغاء المحاولة لأنك غادرت صفحة الامتحان. ابدأ حل الأسئلة من جديد، والتايمر ما زال يعمل ولم يتوقف.' +
+    ' (عدد المحاولات الملغاة: ' + state.cancelledAttempts + ')';
+  saveSession(false);
+  exitExamGuard();
+  render();
+  window.scrollTo(0, 0);
+  // الغطاء يزول بعد الرجوع لشاشة البداية
+  setTimeout(hideGuardCover, 450);
+}
+
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden && examActive()) cancelAttempt();
+});
+window.addEventListener('pagehide', () => { if (examActive()) cancelAttempt(); });
+window.addEventListener('pageshow', (e) => { if (e.persisted && examActive()) cancelAttempt(); });
+window.addEventListener('blur', () => {
+  if (examActive() && !guardSuppressed()) cancelAttempt();
+});
+document.addEventListener('fullscreenchange', () => {
+  if (document.fullscreenElement) {
+    guardFullscreenOn = true;
+    guardSuppressUntil = Date.now() + 1200;
+    resetGuardBaseline();
+  } else if (examActive() && guardFullscreenOn && !guardSuppressed()) {
+    cancelAttempt(); // الخروج من ملء الشاشة أثناء الامتحان
+  }
+});
+window.addEventListener('orientationchange', () => {
+  guardOrientationAt = Date.now();
+  resetGuardBaseline();
+});
+
+// كشف النافذة العائمة/تقسيم الشاشة: انكماش مفاجئ كبير في النافذة المرئية
+function onViewportResize() {
+  if (!examActive() || guardSuppressed() || !guardBaseline) return;
+  if (Date.now() - guardOrientationAt < 2000) { resetGuardBaseline(); return; }
+  const ae = document.activeElement;
+  if (ae && (ae.tagName === 'INPUT' || ae.tagName === 'TEXTAREA')) {
+    resetGuardBaseline(); // لوحة مفاتيح الموبايل لا تلغي المحاولة
+    return;
+  }
+  const now = viewportSize();
+  const widthDrop = guardBaseline.w > 0 ? 1 - now.w / guardBaseline.w : 0;
+  const heightDrop = guardBaseline.h > 0 ? 1 - now.h / guardBaseline.h : 0;
+  if (widthDrop > 0.18 || heightDrop > 0.38) cancelAttempt();
+}
+if (window.visualViewport) window.visualViewport.addEventListener('resize', onViewportResize);
+window.addEventListener('resize', onViewportResize);
+
+// منع النسخ والقائمة والاختصارات الشائعة أثناء الامتحان
+['contextmenu', 'copy', 'cut', 'dragstart', 'selectstart'].forEach((type) => {
+  document.addEventListener(type, (e) => {
+    if (!examActive()) return;
+    e.preventDefault();
+    guardWarning('النسخ غير مسموح أثناء الامتحان.');
+  });
+});
+
+function onGuardKey(e) {
+  if (!examActive()) return;
+  const key = (e.key || '').toLowerCase();
+  if (e.key === 'PrintScreen') {
+    e.preventDefault();
+    const now = Date.now();
+    if (now - guardPrintScreenAt > 800) {
+      guardPrintScreenAt = now;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText('').catch(() => {});
+      }
+      guardWarning('لقطات الشاشة غير مسموحة أثناء الامتحان.');
+    }
+    return;
+  }
+  if (e.type !== 'keydown') return;
+  const mod = e.ctrlKey || e.metaKey;
+  const blocked =
+    e.key === 'F12' ||
+    (mod && ['p', 's', 'u'].indexOf(key) !== -1) ||
+    (mod && e.shiftKey && ['i', 'j', 'c'].indexOf(key) !== -1);
+  if (blocked) {
+    e.preventDefault();
+    guardWarning('هذا الإجراء غير مسموح أثناء الامتحان.');
+  }
+}
+document.addEventListener('keydown', onGuardKey);
+document.addEventListener('keyup', onGuardKey);
+window.addEventListener('beforeprint', () => { if (examActive()) showGuardCover(); });
+window.addEventListener('afterprint', () => { if (!examActive()) hideGuardCover(); });
+
+
+
+function renderIntro() {
+  const parts = DATA.parts.map((label, i) =>
+    '<li><span class="n">' + (i + 1) + '.</span><span><span class="name">' + esc(label) +
+    '</span><br><span class="count">' + countInPart(i) + ' questions</span></span></li>').join('');
+  app.innerHTML =
+    (state.cancelMessage
+      ? '<div class="cancel-banner" dir="rtl" lang="ar">' + esc(state.cancelMessage) + '</div>'
+      : '') +
+    '<p class="intro">Type your name, answer all ' + TOTAL + ' questions, and your score appears the moment you finish. You have exactly 10 minutes.</p>' +
+    (state.deadline
+      ? '<div class="timer-banner" dir="rtl" lang="ar">⏱ الوقت المتبقي: <span class="exam-timer" dir="ltr">' + formatRemaining(remainingMs()) + '</span><br>التايمر يعمل الآن ولا يتوقف، حتى لو غادرت الصفحة.</div>'
+      : '') +
+    '<div class="block"><p class="group-label">Before you start</p>' +
+      '<div class="field"><label class="label" for="name">Your name</label>' +
+      '<input id="name" type="text" autocomplete="name" placeholder="Write your full name" value="' + esc(state.name) + '"' + (state.deadline ? ' disabled' : '') + '></div>' +
+      '<div class="field"><label class="label" for="klass">Your class (optional)</label>' +
+      '<input id="klass" type="text" placeholder="3/1" value="' + esc(state.klass) + '"' + (state.deadline ? ' disabled' : '') + '></div>' +
+    '</div>' +
+    '<div class="block"><p class="group-label">What is inside</p><h2 class="group-head">Four parts, ' + TOTAL + ' questions</h2>' +
+      '<ul class="parts">' + parts + '</ul></div>' +
+    '<div class="actions"><button class="btn btn-primary" id="start"' + (state.name.trim() ? '' : ' disabled') + '>Start the exam</button></div>' +
+    '<p class="hint" id="start-hint">' + (state.name.trim() ? '' : 'Write your name to start.') + '</p>' +
+    '<p class="hint">When you finish, your score is sent to your teacher. Keep the page open until you finish; the 10-minute timer never stops, even if you leave this page.</p>' +
+    '<div class="rules-box" dir="rtl" lang="ar"><h3>⚠️ قواعد مهمة قبل البدء</h3><ul>' +
+      '<li>⏱ وقت الامتحان 10 دقائق فقط، والتايمر يبدأ عند أول ضغطة على زر البدء ولا يتوقف أبدًا.</li>' +
+      '<li>لا تغادر صفحة الامتحان ولا تفتح تطبيقًا آخر ولا نافذة عائمة أثناء الامتحان.</li>' +
+      '<li>الخروج من الصفحة أو التبديل لتطبيق آخر أو الخروج من ملء الشاشة يُلغي إجاباتك وتبدأ حل الأسئلة من الأول، لكن التايمر يفضل شغال والوقت المتبقي ينقص.</li>' +
+      '<li>عند انتهاء الـ10 دقائق يُسلَّم الامتحان تلقائيًا بإجاباتك الحالية، حتى لو كنت خارج الصفحة.</li>' +
+      '<li>النسخ ولقطات الشاشة غير مسموحة، واسمك يظهر كعلامة مائية على الأسئلة.</li>' +
+      '<li>عند الضغط على «Start the exam» سيُطلب ملء الشاشة؛ وافق عليه وابقَ داخل الصفحة حتى تنتهي.</li>' +
+    '</ul></div>';
+
+  const nameInput = document.getElementById('name');
+  const klassInput = document.getElementById('klass');
+  const start = document.getElementById('start');
+  const hint = document.getElementById('start-hint');
+  nameInput.addEventListener('input', () => {
+    state.name = nameInput.value;
+    const ready = state.name.trim().length > 0;
+    start.disabled = !ready;
+    hint.textContent = ready ? '' : 'Write your name to start.';
+  });
+  klassInput.addEventListener('input', () => { state.klass = klassInput.value; });
+  nameInput.addEventListener('keydown', (e) => { if (e.key === 'Enter' && state.name.trim()) startExam(); });
+  start.addEventListener('click', () => { if (state.name.trim()) startExam(); });
+}
+
+function renderExam() {
+  const q = DATA.questions[state.index];
+  const answered = state.answers.filter((a) => a !== null).length;
+  const progress = Math.round(((state.index + 1) / TOTAL) * 100);
+  const passage = q.passage ? DATA.passages[q.passage] : null;
+  const options = q.options.map((opt, i) =>
+    '<button type="button" class="option" data-option="' + i + '" aria-pressed="' + (state.answers[state.index] === i) + '">' +
+    '<span class="letter">' + LETTERS[i] + '</span><span>' + esc(opt) + '</span></button>').join('');
+
+  const isLast = state.index === TOTAL - 1;
+  const finishBlock = state.confirmFinish
+    ? '<div class="callout"><h3>' + (TOTAL - answered) + ' question' + ((TOTAL - answered) === 1 ? ' is' : 's are') + ' still unanswered</h3>' +
+      '<p>An unanswered question counts as wrong. You can go back and answer ' + ((TOTAL - answered) === 1 ? 'it' : 'them') + '.</p>' +
+      '<div class="nav"><button class="btn" id="keep">Keep answering</button><button class="btn btn-primary" id="finish-anyway">Finish anyway</button></div></div>'
+    : '';
+
+  app.innerHTML =
+    '<div class="timer-banner" dir="rtl" lang="ar">⏱ الوقت المتبقي: <span class="exam-timer" dir="ltr">' + formatRemaining(remainingMs()) + '</span></div>' +
+    '<div class="meter"><div class="meter-row"><span>' + esc(DATA.parts[q.part]) + '</span><span>' + (state.index + 1) + ' of ' + TOTAL + '</span></div>' +
+    '<div class="bar"><span style="width:' + progress + '%"></span></div></div>' +
+    (passage ? '<div class="passage"><p class="passage-label">' + esc(passage.label) + '</p><p class="text">' + esc(passage.text) + '</p></div>' : '') +
+    '<p class="prompt"><span class="num">' + (state.index + 1) + '.</span> ' + esc(q.prompt) + '</p>' +
+    '<div class="options">' + options + '</div>' +
+    '<div class="nav"><button class="btn" id="prev"' + (state.index === 0 ? ' disabled' : '') + '>Previous</button>' +
+    (isLast ? '<button class="btn btn-primary" id="finish">Finish and see my score</button>'
+            : '<button class="btn btn-primary" id="next">Next question</button>') + '</div>' +
+    finishBlock +
+    '<p class="hint">' + answered + ' of ' + TOTAL + ' answered</p>';
+
+  Array.prototype.forEach.call(app.querySelectorAll('[data-option]'), (button) => {
+    button.addEventListener('click', () => {
+      state.answers[state.index] = Number(button.getAttribute('data-option'));
+      renderExam();
+    });
+  });
+  document.getElementById('prev').addEventListener('click', () => { if (state.index > 0) { state.index--; state.confirmFinish = false; renderExam(); } });
+  const next = document.getElementById('next');
+  if (next) next.addEventListener('click', () => { state.index++; renderExam(); });
+  const finish = document.getElementById('finish');
+  if (finish) finish.addEventListener('click', () => {
+    if (state.answers.filter((a) => a !== null).length < TOTAL) { state.confirmFinish = true; renderExam(); }
+    else finishExam();
+  });
+  const keep = document.getElementById('keep');
+  if (keep) keep.addEventListener('click', () => { state.confirmFinish = false; renderExam(); });
+  const anyway = document.getElementById('finish-anyway');
+  if (anyway) anyway.addEventListener('click', finishExam);
+  window.scrollTo(0, 0);
+}
+
+function renderResult() {
+  const result = score();
+  const missed = DATA.questions.map((_, i) => i).filter((i) => state.answers[i] !== DATA.questions[i].answer);
+  const missedBlock = missed.length === 0 ? '' :
+    '<div class="block"><p class="group-label">What to review</p><h2 class="group-head">Questions to look at again</h2><div class="review">' +
+    missed.map((i) => '<div class="item"><p class="q"><span class="num">' + (i + 1) + '.</span> ' + esc(DATA.questions[i].prompt) + '</p>' +
+      '<p class="line wrong">Your answer: ' + esc(choiceLabel(i)) + '</p>' +
+      '<p class="line right">Correct answer: ' + esc(correctLabel(i)) + '</p></div>').join('') + '</div></div>';
+
+  const allBlock = state.showAll
+    ? '<div class="review">' + DATA.questions.map((q, i) => {
+        const ok = state.answers[i] === q.answer;
+        return '<div class="item"><p class="q"><span class="' + (ok ? 'mark-right' : 'mark-wrong') + '">' + (ok ? '✓' : '✗') +
+          '</span><span class="num">' + (i + 1) + '.</span> ' + esc(q.prompt) + '</p>' +
+          '<p class="line">Your answer: ' + esc(choiceLabel(i)) + '</p>' +
+          '<p class="line right">Correct answer: ' + esc(correctLabel(i)) + '</p></div>';
+      }).join('') + '</div>'
+    : '';
+
+  app.innerHTML =
+    (state.timeUp
+      ? '<div class="timeup-banner" dir="rtl" lang="ar">⏰ انتهى الوقت! تم تسليم إجاباتك تلقائيًا.</div>'
+      : '') +
+    '<div class="result"><p class="result-name">' + esc(state.name.trim()) + (state.klass.trim() ? ' · ' + esc(state.klass.trim()) : '') + '</p>' +
+    '<p class="score">' + result + '<span> / ' + TOTAL + '</span></p>' +
+    '<p class="band">' + band(result) + '</p>' +
+    '<p class="detail">' + (missed.length === 0 ? 'Every answer is correct.' : missed.length + ' answer' + (missed.length === 1 ? ' needs' : 's need') + ' another look.') + '</p></div>' +
+    missedBlock +
+    '<div class="block"><p class="group-label">The full answer key</p>' +
+    '<button class="btn" id="toggle">' + (state.showAll ? 'Hide all ' + TOTAL + ' answers' : 'Show all ' + TOTAL + ' answers') + '</button>' + allBlock + '</div>' +
+    '<div class="nav"><button class="btn" id="home">Back to the start</button>' +
+    (state.timeUp ? '' : '<button class="btn btn-primary" id="again">Try the exam again</button>') + '</div>' +
+    '<div class="send-status hidden" id="send-status" role="status"></div>';
+
+  paintSendStatus();
+  document.getElementById('toggle').addEventListener('click', () => { state.showAll = !state.showAll; renderResult(); });
+  document.getElementById('home').addEventListener('click', () => {
+    state.timeUp = false; state.cancelMessage = ''; state.stage = 'intro'; render();
+  });
+  const again = document.getElementById('again');
+  if (again) again.addEventListener('click', startExam);
+}
+
+function startExam() {
+  if (state.deadline && remainingMs() <= 0) { finishExam(true); return; }
+  if (!state.deadline) {
+    // أول بدء فقط: إنشاء موعد انتهاء الـ10 دقائق وحفظه
+    state.deadline = Date.now() + EXAM_MINUTES * 60 * 1000;
+    state.startedAt = Date.now();
+    state.cancelledAttempts = 0;
+  }
+  state.timeUp = false;
+  state.answers = DATA.questions.map(() => null);
+  state.index = 0;
+  state.showAll = false;
+  state.confirmFinish = false;
+  state.attemptId = makeAttemptId();
+  state.sendStatus = 'idle';
+  state.cancelMessage = '';
+  state.stage = 'exam';
+  saveSession(true);
+  render();
+  enterExamGuard();
+  startTimerLoop();
+}
+
+function finishExam(timeUp) {
+  if (state.stage === 'result') return; // منع التسليم المكرر
+  state.timeUp = !!timeUp;
+  if (!state.attemptId) state.attemptId = makeAttemptId();
+  state.confirmFinish = false;
+  state.showAll = false;
+  state.stage = 'result';
+  exitExamGuard();
+  hideGuardCover();
+  submitResult(); // بناء النتيجة قبل مسح الجلسة
+  clearSession(); // جلسة نظيفة للطالب التالي على نفس الجهاز
+  render();
+  window.scrollTo(0, 0);
+}
+
+function render() {
+  if (state.stage === 'intro') renderIntro();
+  else if (state.stage === 'exam') renderExam();
+  else renderResult();
+}
+
+restoreSession(); // استعادة التايمر إن كانت هناك جلسة لم تنتهِ
+if (state.stage !== 'result') render();
+paintTimer();
+flushQueue(); // إرسال أي نتيجة محفوظة من مرة سابقة
+</script>
+</body>
+</html>
